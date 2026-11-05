@@ -5,6 +5,8 @@ documentation. Long arrays are cut to their first two items, and personal names 
 and agents are removed. Field names and values are otherwise unchanged, including the Arabic
 text.
 
+Privacy review (4 Nov 2026): REGA and tourism licence numbers (`regaLicenceNumber`, `regaFullReference`, `regaAdvertiserLicence`, `adLicenseNumber`, `tourismLicenceNumber`), land and plot numbers and auction title deed numbers read `[removed]`, and the coordinates of listings, rentals and the auctioned plot are rounded to three decimals (about 100 m). District, plan number and project locations are kept, as is the brokerage company's licence.
+
 | File | Request |
 |---|---|
 | `cities.json` | `GET /cities` |

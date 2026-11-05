@@ -13,8 +13,8 @@
     "zone": "الملقا",
     "district": "الملقا",
     "coordinates": {
-      "lat": 24.81687114,
-      "lng": 46.60319958
+      "lat": 24.817,
+      "lng": 46.603
     },
     "bedrooms": 1,
     "bathrooms": 1,
@@ -73,8 +73,8 @@
     ],
     "houseRules": null,
     "cancellationPolicy": "لا يمكن الغاء الحجز",
-    "regaLicenceNumber": "10593532",
-    "tourismLicenceNumber": "50037679",
+    "regaLicenceNumber": "[removed]",
+    "tourismLicenceNumber": "[removed]",
     "providerName": "Mabet",
     "isHostVerified": false,
     "publishedAt": "2026-08-10T12:00:04.655Z"

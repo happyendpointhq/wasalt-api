@@ -10,15 +10,15 @@
     "city": "جدة",
     "address": "المسرة، جنوب جدة، جدة",
     "coordinates": {
-      "lat": 21.2644219817422,
-      "lng": 39.2434717614938
+      "lat": 21.264,
+      "lng": 39.243
     },
     "plotAreaSqm": 899.95,
     "additionalAttributes": [
       {
         "key": "plotNumber",
         "label": "رقم القطعة",
-        "value": "204"
+        "value": "[removed]"
       },
       {
         "key": "planNumber",

@@ -16,14 +16,14 @@
     "district": "ظهرة لبن",
     "address": "ظهرة لبن، غرب الرياض، الرياض",
     "coordinates": {
-      "lat": 24.6205598,
-      "lng": 46.5086854
+      "lat": 24.621,
+      "lng": 46.509
     },
     "isApproximateLocation": true,
     "builtUpAreaSqm": 127.38,
     "bedrooms": 4,
     "isRegaLicensed": true,
-    "regaLicenceNumber": "209840",
+    "regaLicenceNumber": "[removed]",
     "imageCount": 13,
     "images": [
       "https://assets.wasalt.com/properties/5891941/images/abba1816-6d45-4070-976b-551c53e7697b.jpg"
@@ -37,7 +37,7 @@
     ],
     "owner": {
       "capacity": "individual_broker",
-      "regaAdvertiserLicence": "7100311316"
+      "regaAdvertiserLicence": "[removed]"
     },
     "streetInfo": [
       {

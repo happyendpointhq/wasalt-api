@@ -129,13 +129,13 @@ API's public documentation. The full responses are in [`samples/`](samples/).
         "currency": "ر.س",
         "cityId": 273,
         "districtId": 2170,
-        "coordinates": { "lat": 24.6205598, "lng": 46.5086854 },
+        "coordinates": { "lat": 24.621, "lng": 46.509 },
         "isApproximateLocation": true,
         "builtUpAreaSqm": 127.38,
         "bedrooms": 4,
         "isRegaLicensed": true,
-        "regaLicenceNumber": "209840",
-        "regaFullReference": "495464-SAU-BU-209840",
+        "regaLicenceNumber": "[removed]",
+        "regaFullReference": "[removed]",
         "publishedAt": "2026-08-16T22:29:26.795Z"
       }
     ]
@@ -234,8 +234,8 @@ wrong numbers or missing rows rather than errors.
   missing on the live row we checked, so read it with `.get()`). `/property-details` adds a
   `regaLicence` list of sections with Arabic labels and stable English keys: the
   `rega_information` section holds `adLicenseNumber`, `status`, `creationDate`, `endDate`
-  and `adLicenseUrl` (REGA's own verification page). The two numbers differ (live: row
-  `647107`, detail `adLicenseNumber` `7100328762`), so store both. Most sections list
+  and `adLicenseUrl` (REGA's own verification page). The two numbers differ (on the live
+  listing we checked, a 6-digit row number and a 10-digit detail number), so store both. Most sections list
   `fields`, but `property_borders` nests them under `groups`. One section names the
   employee responsible for the ad; `quickstart.py` skips it.
   `rega_verified=false` is a real filter: it returns the unlicensed remainder.
@@ -411,7 +411,7 @@ RapidAPI with a free tier.
 - Catalogue: [happyendpoint.com/library](https://happyendpoint.com/library)
 - Datasets: [happyendpoint.com/datasets](https://happyendpoint.com/datasets)
 - Documentation: [docs.happyendpoint.com](https://docs.happyendpoint.com)
-- Contact: happyendpointhq@gmail.com
+- Contact: hello@happyendpoint.com
 
 ## Licence
 

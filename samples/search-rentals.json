@@ -20,8 +20,8 @@
         "district": "الملقا",
         "address": "الملقا, الرياض",
         "coordinates": {
-          "lat": 24.81687114,
-          "lng": 46.60319958
+          "lat": 24.817,
+          "lng": 46.603
         },
         "bedrooms": 1,
         "bathrooms": 1,
@@ -48,7 +48,7 @@
             "groupAr": "مطبخ"
           }
         ],
-        "regaLicenceNumber": "10593532",
+        "regaLicenceNumber": "[removed]",
         "providerName": "Mabet",
         "packageTier": "Daily Rental",
         "imageFileNames": [

@@ -26,15 +26,15 @@
         "address": "ظهرة لبن، غرب الرياض، الرياض",
         "zipCode": "13787",
         "coordinates": {
-          "lat": 24.6205598,
-          "lng": 46.5086854
+          "lat": 24.621,
+          "lng": 46.509
         },
         "isApproximateLocation": true,
         "builtUpAreaSqm": 127.38,
         "bedrooms": 4,
         "isRegaLicensed": true,
-        "regaLicenceNumber": "209840",
-        "regaFullReference": "495464-SAU-BU-209840",
+        "regaLicenceNumber": "[removed]",
+        "regaFullReference": "[removed]",
         "isAuction": false,
         "createdAt": "2026-08-16T21:56:54.038Z",
         "publishedAt": "2026-08-16T22:29:26.795Z",
@@ -45,7 +45,7 @@
         "owner": {
           "capacity": "individual_broker",
           "roleEn": "Authorized Broker",
-          "regaAdvertiserLicence": "7100311316"
+          "regaAdvertiserLicence": "[removed]"
         },
         "score": 100,
         "leadCount": 0,
