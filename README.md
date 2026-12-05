@@ -296,6 +296,19 @@ instead of API calls, [contact us](https://happyendpoint.com/contact?utm_source=
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish two Wasalt scrapers on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [Wasalt Scraper: Saudi Property for Sale and Rent](https://apify.com/happyendpoint/wasalt-property-search-scraper) | Search Wasalt, the Saudi property portal: homes and land for sale or long-term rent, short-term rentals, and lookups for cities, districts and neighborhoods. Each listing has price, area, bedrooms, location and licence status. Filters cover use, category, size and building age. |
+| [Wasalt Projects and Auctions Scraper: Off-Plan and Bids](https://apify.com/happyendpoint/wasalt-projects-auctions-scraper) | Browse Wasalt off-plan developments in Saudi Arabia with price bands, unit mix and availability, and follow property auctions: events, lots, starting and highest bids, deposits and activity. Filter by city, zone, auction stage, format and seller. |
+
+How the actors, this API and our datasets compare: [Wasalt scraper guide](https://happyendpoint.com/wasalt-scraper?utm_source=github&utm_medium=readme&utm_campaign=wasalt-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Use it from Claude, Cursor or any MCP client
 
 RapidAPI exposes every endpoint as an MCP tool, so an AI assistant can query Saudi listings
